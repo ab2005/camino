@@ -11,3 +11,10 @@ gradlew.bat
 .DS_Store
 /build
 /captures
+
+# voice assistant
+voice/.venv
+__pycache__/
+*.pyc
+voice/micclaude.toml
+*.jsonl

@@ -22,3 +22,13 @@ Run the following to build and upload everything:
 # Finishing up
 Sign in to https://bintray.com/ to see how you did. If this is your first deploy of the package then you’ll have to send a message to get approved for that package name. A message should pop up on the site explaining how to go about sending that request. Approval for this should take less than a couple hours.
 # camino
+
+## voice/
+
+`voice/` holds **micclaude**, a standalone Python app that transcribes your
+microphone locally and forwards a question to Claude Code when you address it
+by name. See [voice/README.md](voice/README.md).
+
+```bash
+cd voice && pip install -r requirements.txt && python -m micclaude
+```

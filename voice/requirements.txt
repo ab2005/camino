@@ -1,0 +1,12 @@
+# Microphone capture (needs PortAudio: `brew install portaudio`,
+# `apt install libportaudio2`, or the bundled DLL on Windows).
+sounddevice>=0.4.6
+
+# Local speech-to-text. Pulls in ctranslate2 and downloads the Whisper model
+# on first run. Skip it if you set transcribe.backend = "openai".
+faster-whisper>=1.0.0
+numpy>=1.24
+
+# Optional but recommended: proper voice-activity detection instead of the
+# built-in energy threshold. Pick whichever wheel installs on your platform.
+webrtcvad-wheels>=2.0.14; platform_system != "Darwin" or platform_machine != "arm64"
